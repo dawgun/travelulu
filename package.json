@@ -1,0 +1,22 @@
+{
+  "name": "travelulu",
+  "version": "1.0.0",
+  "description": "Una web estática de viajes usando HTML, CSS, JS y Tailwind",
+  "main": "index.html",
+  "scripts": {
+    "start": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css"
+  },
+  "keywords": [
+    "travel",
+    "tailwind",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.3.0"
+  }
+}
